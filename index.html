@@ -2,13 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Legendary Weapon RNG — Roblox Hack-and-Slash Where Weapons Drop From Enemies</title>
-<meta name="description" content="Legendary Weapon RNG is a solo-developed Roblox hack-and-slash RPG. Defeat enemies, take the weapons they drop, and chase rarities up to 1 in 10,000,000. Your weapons float around you and fight on their own — AFK auto-battle is built in for everyone. 500+ weapons, free to play.">
+<meta name="description" content="Legendary Weapon RNG is a solo-developed Roblox hack-and-slash RPG. Defeat enemies, take the weapons they drop, and chase rarities up to 1 in 10,000,000. Your weapons float around you and fight on their own — AFK auto-battle is built in for everyone. 500+ weapons, free to play. Play instantly in Chrome, no install.">
 <meta property="og:title" content="Legendary Weapon RNG — Roblox Hack-and-Slash">
-<meta property="og:description" content="Every weapon drops from an enemy you defeated. 20 rarities up to 1 in 10,000,000. AFK auto-battle for everyone. Free to play on Roblox.">
+<meta property="og:description" content="Every weapon drops from an enemy you defeated. 20 rarities up to 1 in 10,000,000. AFK auto-battle for everyone. Free to play on Roblox — play in your browser, no install.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://legendaryweaponrng.github.io/img/icon.png">
+<meta property="og:image" content="https://legendaryweaponrng.github.io/assets/asset-039ea76f13.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,33 +24,6 @@
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "description": "A solo-developed Roblox hack-and-slash RPG where weapons drop from defeated enemies. Chase 20 rarities up to 1 in 10,000,000, absorb drops into your CORE, and let your weapons fight on their own with built-in AFK auto-battle."
 }
-
-// Weapon cards: tilt toward the pointer, click to enlarge in a glass dialog.
-const box=document.getElementById('weaponbox');
-document.querySelectorAll('.gallery figure').forEach(fig=>{
-  fig.addEventListener('pointermove',e=>{
-    const r=fig.getBoundingClientRect();
-    const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
-    fig.style.transition='transform .12s ease-out';
-    fig.style.transform=`perspective(650px) rotateY(${x*20}deg) rotateX(${-y*20}deg) translateY(-8px) scale(1.04)`;
-  });
-  fig.addEventListener('pointerleave',()=>{fig.style.transition='transform .55s cubic-bezier(.34,1.56,.64,1)';fig.style.transform='';});
-  fig.addEventListener('click',()=>{
-    const img=fig.querySelector('img'), cap=fig.querySelector('figcaption');
-    box.querySelector('img').src=img.src; box.querySelector('img').alt=img.alt;
-    box.querySelector('figcaption').innerHTML=cap.innerHTML; box.showModal();
-  });
-});
-box.querySelector('button').addEventListener('click',()=>box.close());
-box.addEventListener('click',e=>{if(e.target===box)box.close();});
-// Codes: tap to copy.
-document.querySelectorAll('.code').forEach(btn=>{
-  btn.addEventListener('click',async()=>{
-    try{await navigator.clipboard.writeText(btn.dataset.code);}catch(e){}
-    const em=btn.querySelector('em'); em.textContent='Copied';
-    setTimeout(()=>em.textContent='Copy',1600);
-  });
-});
 </script>
 <script type="application/ld+json">
 {
@@ -60,43 +34,16 @@ document.querySelectorAll('.code').forEach(btn=>{
     { "@type": "Question", "name": "What is the rarest thing in the game?", "acceptedAnswer": { "@type": "Answer", "text": "The ERROR rarity, at 1 in 10,000,000. Every weapon also carries a serial number, and the first discoverer's name stays on it permanently, so a true one-of-a-kind drop is possible." } },
     { "@type": "Question", "name": "Can I play AFK?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your weapons fight on their own around you, and auto-battle is built into the game for everyone from the start." } },
     { "@type": "Question", "name": "Is it free to play?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, completely free to play on Roblox." } },
-    { "@type": "Question", "name": "Are there codes?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — try code LEGENDARY in game." } },
+    { "@type": "Question", "name": "Are there codes?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — codes THANKYOU and 500LIKES are listed in the FAQ on this page. Each code can be redeemed once." } },
     { "@type": "Question", "name": "Who makes it?", "acceptedAnswer": { "@type": "Answer", "text": "A solo developer (keppekicamp). Bug reports and feedback are welcome in the ZENMAI group on Roblox." } }
   ]
 }
-
-// Weapon cards: tilt toward the pointer, click to enlarge in a glass dialog.
-const box=document.getElementById('weaponbox');
-document.querySelectorAll('.gallery figure').forEach(fig=>{
-  fig.addEventListener('pointermove',e=>{
-    const r=fig.getBoundingClientRect();
-    const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
-    fig.style.transition='transform .12s ease-out';
-    fig.style.transform=`perspective(650px) rotateY(${x*20}deg) rotateX(${-y*20}deg) translateY(-8px) scale(1.04)`;
-  });
-  fig.addEventListener('pointerleave',()=>{fig.style.transition='transform .55s cubic-bezier(.34,1.56,.64,1)';fig.style.transform='';});
-  fig.addEventListener('click',()=>{
-    const img=fig.querySelector('img'), cap=fig.querySelector('figcaption');
-    box.querySelector('img').src=img.src; box.querySelector('img').alt=img.alt;
-    box.querySelector('figcaption').innerHTML=cap.innerHTML; box.showModal();
-  });
-});
-box.querySelector('button').addEventListener('click',()=>box.close());
-box.addEventListener('click',e=>{if(e.target===box)box.close();});
-// Codes: tap to copy.
-document.querySelectorAll('.code').forEach(btn=>{
-  btn.addEventListener('click',async()=>{
-    try{await navigator.clipboard.writeText(btn.dataset.code);}catch(e){}
-    const em=btn.querySelector('em'); em.textContent='Copied';
-    setTimeout(()=>em.textContent='Copy',1600);
-  });
-});
 </script>
 <style>
 :root{--ink:#07090f;--paper:#f4f6fb;--muted:#aeb6c8;--gold:#ffd75e;--ice:#9fd8ff;--rim:rgba(255,255,255,.28);--spring:cubic-bezier(.34,1.56,.64,1)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--paper);line-height:1.7;overflow-x:hidden;
- font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",system-ui,sans-serif}
+body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));margin:0;background:var(--ink);color:var(--paper);line-height:1.7;overflow-x:hidden;
+ font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI","Hiragino Sans","Noto Sans JP",system-ui,sans-serif}
 .bg{position:fixed;inset:0;z-index:-1;background:
  radial-gradient(900px 600px at 85% -10%,rgba(177,140,255,.34),transparent 60%),
  radial-gradient(800px 560px at -10% 30%,rgba(80,160,255,.26),transparent 60%),
@@ -188,7 +135,7 @@ dialog.weaponbox button{position:absolute;top:12px;right:12px;width:38px;height:
 .bottombar{display:none}
 @media(max-width:640px){
  nav a.play{display:none}
- .bottombar{display:flex;opacity:0;pointer-events:none;transition:opacity .35s,transform .45s var(--spring);position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:50;
+ .bottombar{display:flex;opacity:1;pointer-events:auto;transition:opacity .35s,transform .45s var(--spring);position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:50;
   padding:6px;border-radius:999px;width:max-content;max-width:94vw}
  .bottombar a{display:inline-flex;align-items:center;height:48px;padding:0 30px;border-radius:999px;
   background:linear-gradient(180deg,#ffe083,var(--gold));color:#171408;font-weight:780;text-decoration:none;
@@ -234,11 +181,40 @@ main{position:relative;z-index:1}
  .stage .w3,.stage .w4{display:none}}
 nav.glass{transform:translateX(-50%) translateZ(0)}
 .bottombar.glass{transform:translateX(-50%) translateZ(0)}
+
+.lang{display:flex;border:1px solid var(--rim);border-radius:999px;overflow:hidden;flex:none;background:rgba(7,9,15,.35)}
+.lang button{appearance:none;border:0;background:transparent;color:var(--muted);font:inherit;font-size:.82rem;font-weight:750;padding:0 12px;height:44px;cursor:pointer;white-space:nowrap}
+.lang button[aria-pressed="true"]{background:var(--paper);color:#0a0e24}
+.cta-note{max-width:620px;margin:10px auto 0;font-size:.95rem;color:var(--muted);position:relative;z-index:1}
+.cta-note strong{color:#fff}
+.cta-alt{margin:8px auto 0;font-size:.95rem;position:relative;z-index:1}
+.cta-alt a{color:var(--ice);font-weight:700;text-underline-offset:3px;display:inline-block;padding:6px 2px}
+.env-wrap{position:relative;z-index:1}
+.env-pill{display:inline-flex;align-items:center;gap:7px;margin-top:8px;font-size:.82rem;font-weight:700;color:var(--muted);border:1px solid var(--rim);border-radius:999px;padding:5px 12px;background:rgba(7,9,15,.35)}
+.env-pill .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+.env-pill.ok .dot{background:#2ee06f}
+.campaign .lead{margin-top:0;font-size:1.05rem}
+.campaign .lead strong{color:var(--gold)}
+.campaign-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:20px 0 4px;padding:0;list-style:none}
+.campaign-steps li{margin:0}
+.campaign-steps .num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;
+ background:linear-gradient(180deg,#ffe083,var(--gold));color:#171408;font-weight:800;font-size:.95rem;margin-bottom:8px;
+ box-shadow:inset 0 1px 0 #fff,0 6px 16px rgba(255,215,94,.3)}
+.campaign-steps b{display:block;color:#fff;margin-bottom:2px}
+.campaign-steps span{font-size:.94rem}
+.campaign .easy{display:inline-block;margin-top:16px;padding:7px 16px;border-radius:999px;border:1px solid var(--rim);
+ background:rgba(255,215,94,.12);color:var(--gold);font-weight:700;font-size:.92rem}
+.campaign .go{display:inline-block;margin-top:16px;margin-left:10px;font-weight:750;color:var(--ice);text-underline-offset:3px}
+@media(max-width:640px){.campaign-steps{grid-template-columns:1fr;gap:14px}.campaign .go{margin-left:0;display:block}}
+@media(max-width:640px){.lang button{padding:0 10px}.panel{padding:22px 20px}.faq .qa{padding:20px}
+.bottombar{bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.bottombar a{min-height:48px;text-align:center;line-height:1.3}
+main{padding-bottom:calc(130px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}}
 </style>
 </head>
 
 <body>
-<div class="bgimg scene on" style="background-image:url('img/asset01.jpg')"></div><div class="bgimg scene" style="background-image:url('img/asset02.jpg')"></div><div class="bgimg scene" style="background-image:url('img/asset03.jpg')"></div><div class="bgimg scene" style="background-image:url('img/asset04.jpg')"></div><div class="stage" aria-hidden="true"><img class="char" data-from="0.18" data-to="0.42" src="img/char.png" alt=""><img class="w1" data-from="0.40" data-to="0.60" src="img/asset14.webp" alt=""><img class="w2" data-from="0.48" data-to="0.68" src="img/asset15.webp" alt=""><img class="w3" data-from="0.56" data-to="0.76" src="img/asset16.webp" alt=""><img class="w4" data-from="0.64" data-to="0.84" src="img/asset17.webp" alt=""><img class="loot" data-from="0.78" data-to="0.97" src="img/loot.png" alt=""></div><div class="bgveil"></div>
+<div class="bgimg scene on" style="background-image:url('assets/asset-3e96f3a29d.jpg')"></div><div class="bgimg scene" style="background-image:url('assets/asset-99c53103b8.jpg')"></div><div class="bgimg scene" style="background-image:url('assets/asset-15885a297d.jpg')"></div><div class="bgimg scene" style="background-image:url('assets/asset-c7d6c61ec3.jpg')"></div><div class="stage" aria-hidden="true"><img class="char" data-from="0.18" data-to="0.42" src="assets/asset-adcdde2ee7.png" alt=""><img class="w1" data-from="0.40" data-to="0.60" src="assets/asset-64111528ee.webp" alt=""><img class="w2" data-from="0.48" data-to="0.68" src="assets/asset-7b47e07ef1.webp" alt=""><img class="w3" data-from="0.56" data-to="0.76" src="assets/asset-1cfabb64f3.webp" alt=""><img class="w4" data-from="0.64" data-to="0.84" src="assets/asset-9094b3c588.webp" alt=""><img class="loot" data-from="0.78" data-to="0.97" src="assets/asset-420647f78a.png" alt=""></div><div class="bgveil"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <filter id="glass-distort" x="-5%" y="-5%" width="110%" height="110%">
 <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="7" result="noise"/>
@@ -246,99 +222,288 @@ nav.glass{transform:translateX(-50%) translateZ(0)}
 <feDisplacementMap in="SourceGraphic" in2="soft" scale="12" xChannelSelector="R" yChannelSelector="G"/>
 </filter></defs></svg>
 <nav class="glass" aria-label="Main">
-  <span class="brand"><img src="img/asset09.jpg" alt="">Legendary Weapon RNG</span>
-  <a class="play" href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">&#9654; Play free</a>
+  <span class="brand"><img src="assets/asset-039ea76f13.jpg" alt="">Legendary Weapon RNG</span>
+  <div class="lang" role="group" aria-label="Language"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-ja" aria-pressed="false">日本語</button></div>
+  <a class="play js-cta" href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">&#9654; <span class="js-cta-short">Play free</span></a>
 </nav>
 <main>
   <div class="hero">
-    <img class="icon" src="img/asset10.jpg" alt="Legendary Weapon RNG game icon — a character asleep while weapons fight around them">
+    <img class="icon" src="assets/asset-039ea76f13.jpg" alt="Legendary Weapon RNG game icon — a cosmic scythe blazing on a purple background">
     <h1>Legendary Weapon RNG</h1>
-    <p class="tagline">A hack-and-slash RPG on Roblox where every weapon drops from an enemy you defeated.</p>
-    <p class="sub">Legendary Weapon RNG is a free-to-play Roblox RPG made by a solo developer. You fight through areas full of enemies, and the weapons those enemies drop become your arsenal. If you want a stronger weapon, you go and take it from something stronger.</p>
-    <a class="play" href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">&#9654; Play on Roblox (free)</a>
-    <img class="heroshot" src="img/asset11.jpg" alt="In-game screenshot: a huge ornate double axe and other weapons float at the FORGE, ready to be upgraded">
+    <p class="tagline" data-i18n="tagline">A hack-and-slash RPG on Roblox where every weapon drops from an enemy you defeated.</span></p>
+    <p class="sub" data-i18n="sub">Legendary Weapon RNG is a free-to-play Roblox RPG made by a solo developer. You fight through areas full of enemies, and the weapons those enemies drop become your arsenal. If you want a stronger weapon, you go and take it from something stronger.</p>
+    <a class="play js-cta" href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">&#9654; <span class="js-cta-label">Play on Roblox (free)</span></a>
+    <p class="cta-note js-cta-note"></p>
+    <p class="cta-alt js-cta-alt" hidden><a href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG" data-i18n="altLink">Not working? Open the game page instead →</a></p>
+    <div class="env-wrap"><span class="env-pill js-env-pill"><span class="dot"></span><span class="js-env-text"></span></span></div>
+    <img class="heroshot" src="assets/asset-6ef187bf2f.png" alt="Official game thumbnail: a player stands in a rainbow field while legendary weapons float around them and strike a slime">
     <div class="stats">
-      <span class="glass"><b>500+</b> weapons</span>
-      <span class="glass"><b>20</b> rarities</span>
-      <span class="glass">Rarest drop <b>1 in 10,000,000</b></span>
-      <span class="glass"><b>AFK</b> auto-battle for everyone</span>
+      <span class="glass"><b>500+</b> <span data-i18n="stat1">weapons</span></span>
+      <span class="glass"><b>20</b> <span data-i18n="stat2">rarities</span></span>
+      <span class="glass"><span data-i18n="stat3a">Rarest drop</span> <b>1 in 10,000,000</b></span>
+      <span class="glass"><b>AFK</b> <span data-i18n="stat4">auto-battle for everyone</span></span>
     </div>
   </div>
 
-  <h2>See it in action</h2>
-  <p>The same trailer that plays on the Roblox game page — real gameplay, real drops.</p>
-  <video class="trailer" controls preload="none" poster="img/asset12.jpg" playsinline>
-    <source src="video/asset13.mp4" type="video/mp4">
-    Your browser does not support embedded video — watch it on the <a href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">Roblox game page</a>.
+  <h2 data-i18n="trailerTitle">See it in action</h2>
+  <p data-i18n="trailerSub">A quick look at the hunt — real gameplay, real drops.</p>
+  <video class="trailer" controls preload="none" poster="assets/asset-1a52e0f5be.png" playsinline>
+    <source src="assets/promo.mp4" type="video/mp4">
+    <span data-i18n="trailerFallback">Your browser does not support embedded video — watch it on the</span> <a href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG" data-i18n="gamePage">Roblox game page</a>.
   </video>
 
-  <h2>The arsenal</h2>
-  <p>Every weapon below is an original design from the game — and in game, none of them are handed to you. Each one drops from an enemy. Chase them all, absorb the spares into your CORE, and keep only the best.</p>
+  <h2 data-i18n="arsenalTitle">The arsenal</h2>
+  <p data-i18n="arsenalSub">Every weapon below is an original design from the game — and in game, none of them are handed to you. Each one drops from an enemy. Chase them all, absorb the spares into your CORE, and keep only the best.</p>
   <div class="gallery">
-    <figure class="glass"><img src="img/asset14.webp" alt="VoidClaw — a dark scythe with purple crystal shards"><figcaption><b>VoidClaw</b> — scythe</figcaption></figure>
-    <figure class="glass"><img src="img/asset15.webp" alt="Sirius — a glowing trident"><figcaption><b>Sirius</b> — trident</figcaption></figure>
-    <figure class="glass"><img src="img/asset16.webp" alt="Eclipse — a scythe wreathed in a glowing ring"><figcaption><b>Eclipse</b> — scythe, 1 in 10,000,000 class</figcaption></figure>
-    <figure class="glass"><img src="img/asset17.webp" alt="Gemma — a staff topped with a bright gem"><figcaption><b>Gemma</b> — staff</figcaption></figure>
+    <figure class="glass"><img src="assets/asset-64111528ee.webp" alt="VoidClaw — a dark scythe with purple crystal shards"><figcaption><b>VoidClaw</b> — <span data-i18n="w1">scythe</span></figcaption></figure>
+    <figure class="glass"><img src="assets/asset-7b47e07ef1.webp" alt="Sirius — a glowing trident"><figcaption><b>Sirius</b> — <span data-i18n="w2">trident</span></figcaption></figure>
+    <figure class="glass"><img src="assets/asset-1cfabb64f3.webp" alt="Eclipse — a scythe wreathed in a glowing ring"><figcaption><b>Eclipse</b> — <span data-i18n="w3">scythe, 1 in 10,000,000 class</span></figcaption></figure>
+    <figure class="glass"><img src="assets/asset-9094b3c588.webp" alt="Gemma — a staff topped with a bright gem"><figcaption><b>Gemma</b> — <span data-i18n="w4">staff</span></figcaption></figure>
   </div>
 
-  <h2>How it plays</h2>
+  <h2 data-i18n="howTitle">How it plays</h2>
   <div class="panel glass">
   <ol>
-    <li><strong>Fight</strong> — Battle enemies and bosses across a chain of areas, including HARD difficulty tiers.</li>
-    <li><strong>Drop</strong> — Every defeated enemy can drop a weapon. Your LUCK stat decides how good the drop is, across 20 rarities.</li>
-    <li><strong>Equip and absorb</strong> — Equip the best drops. Absorb the rest into your CORE to grow permanently stronger.</li>
-    <li><strong>Push further</strong> — Stronger weapons open stronger areas, whose enemies drop even better weapons.</li>
+    <li data-i18n-html="step1"><strong>Fight</strong> — Battle enemies and bosses across a chain of areas, including HARD difficulty tiers.</li>
+    <li data-i18n-html="step2"><strong>Drop</strong> — Every defeated enemy can drop a weapon. Your LUCK stat decides how good the drop is, across 20 rarities.</li>
+    <li data-i18n-html="step3"><strong>Equip and absorb</strong> — Equip the best drops. Absorb the rest into your CORE to grow permanently stronger.</li>
+    <li data-i18n-html="step4"><strong>Push further</strong> — Stronger weapons open stronger areas, whose enemies drop even better weapons.</li>
   </ol>
-  <p>Your weapons float around you and fight on their own, so the hunt continues hands-free: AFK auto-battle is a core system for every player, not a paid perk. Sessions can be active boss hunts or long idle grinds — both move you forward.</p>
+  <p data-i18n="afkText">Your weapons float around you and fight on their own, so the hunt continues hands-free: AFK auto-battle is a core system for every player, not a paid perk. Sessions can be active boss hunts or long idle grinds — both move you forward.</p>
   </div>
 
-  <h2>Key features</h2>
+  <h2 data-i18n="featuresTitle">Key features</h2>
   <div class="panel glass">
   <ul>
-    <li><strong>500+ weapons</strong>, each with its own power — no two drops are ever exactly the same</li>
-    <li><strong>20 rarities</strong>, from common drops to ERROR at <strong>1 in 10,000,000</strong></li>
-    <li><strong>Serial Numbers</strong> — the first player to discover a weapon gets their name recorded on it forever</li>
-    <li><strong>CORE system</strong> — absorb duplicate and weaker weapons to grow stronger</li>
-    <li><strong>FORGE</strong> — a second path to chase the rarest weapons</li>
-    <li><strong>Daily BAZAAR</strong> — a player market for trading</li>
-    <li><strong>Leaderboards</strong> — Top Power and Top Asset Value</li>
-    <li><strong>Weekend events</strong> — boosted LUCK and drop rates</li>
-    <li><strong>Solo developed</strong> and actively updated; saves and purchases are permanent</li>
+    <li data-i18n-html="f1"><strong>500+ weapons</strong>, each with its own power — no two drops are ever exactly the same</li>
+    <li data-i18n-html="f2"><strong>20 rarities</strong>, from common drops to ERROR at <strong>1 in 10,000,000</strong></li>
+    <li data-i18n-html="f3"><strong>Serial Numbers</strong> — the first player to discover a weapon gets their name recorded on it forever</li>
+    <li data-i18n-html="f4"><strong>CORE system</strong> — absorb duplicate and weaker weapons to grow stronger</li>
+    <li data-i18n-html="f5"><strong>FORGE</strong> — a second path to chase the rarest weapons</li>
+    <li data-i18n-html="f6"><strong>Daily BAZAAR</strong> — a player market for trading</li>
+    <li data-i18n-html="f7"><strong>Leaderboards</strong> — Top Power and Top Asset Value</li>
+    <li data-i18n-html="f8"><strong>Weekend events</strong> — boosted LUCK and drop rates</li>
+    <li data-i18n-html="f9"><strong>Solo developed</strong> and actively updated; saves and purchases are permanent</li>
   </ul>
+  </div>
+
+  <h2 data-i18n="campaignTitle">Share your hunt, unlock VIP</h2>
+  <div class="panel glass campaign">
+    <p class="lead" data-i18n-html="campaignLead">Dropped a weapon you're proud of? <strong>Even the smallest post counts</strong> — one screenshot, a short clip, or a few words about your run. Post it on social media, drop the link in the ZENMAI Group Forum, and we'll DM you a special code that unlocks the VIP features.</p>
+    <ol class="campaign-steps">
+      <li><span class="num">1</span><b data-i18n="campaignStep1Title">Play &amp; snap</b><span data-i18n="campaignStep1">Grab a screenshot or clip — or just note how it went.</span></li>
+      <li><span class="num">2</span><b data-i18n="campaignStep2Title">Post it</b><span data-i18n="campaignStep2">Any platform, any size. One screenshot is plenty.</span></li>
+      <li><span class="num">3</span><b data-i18n="campaignStep3Title">Drop the link</b><span data-i18n="campaignStep3">Put your post link in the ZENMAI Group Forum, then watch your DMs for your VIP code.</span></li>
+    </ol>
+    <span class="easy" data-i18n="campaignEasy">One screenshot is enough · follower count doesn't matter</span>
+    <a class="go" href="https://www.roblox.com/communities/1096824484/ZENMAI" data-i18n="campaignLink">Open the ZENMAI group →</a>
   </div>
 
   <h2>FAQ</h2>
   <div class="faq">
-    <div class="qa glass"><p><strong>How do I get weapons?</strong><br>Weapons drop from defeated enemies and bosses — every weapon in your arsenal was taken from something you defeated.</p></div>
-    <div class="qa glass"><p><strong>What is the rarest thing in the game?</strong><br>The ERROR rarity, at 1 in 10,000,000. Every weapon also carries a serial number, and the first discoverer's name stays on it permanently, so a true one-of-a-kind drop is possible.</p></div>
-    <div class="qa glass"><p><strong>Can I play AFK?</strong><br>Yes. Your weapons fight on their own around you, and auto-battle is built into the game for everyone from the start.</p></div>
-    <div class="qa glass"><p><strong>Is it free to play?</strong><br>Yes, completely free to play on Roblox.</p></div>
-    <div class="qa glass"><p><strong>Are there codes?</strong><br>Yes — tap a code to copy it. Each code can be redeemed once.</p>
+    <div class="qa glass"><p><strong data-i18n="q1">How do I get weapons?</strong><br><span data-i18n="a1">Weapons drop from defeated enemies and bosses — every weapon in your arsenal was taken from something you defeated.</p></div>
+    <div class="qa glass"><p><strong data-i18n="q2">What is the rarest thing in the game?</strong><br><span data-i18n="a2">The ERROR rarity, at 1 in 10,000,000. Every weapon also carries a serial number, and the first discoverer's name stays on it permanently, so a true one-of-a-kind drop is possible.</span></p></div>
+    <div class="qa glass"><p><strong data-i18n="q3">Can I play AFK?</strong><br><span data-i18n="a3">Yes. Your weapons fight on their own around you, and auto-battle is built into the game for everyone from the start.</span></p></div>
+    <div class="qa glass"><p><strong data-i18n="q4">Is it free to play?</strong><br><span data-i18n="a4">Yes, completely free to play on Roblox.</span></p></div>
+    <div class="qa glass"><p><strong data-i18n="q5">Are there codes?</strong><br><span data-i18n="a5">Yes — tap a code to copy it. Each code can be redeemed once.</span></p>
 <div class="codes">
-<button class="code" data-code="LEGENDARY"><b>LEGENDARY</b><span>1 Gacha Ticket</span><em>Copy</em></button>
-<button class="code" data-code="1000LIKES"><b>1000LIKES</b><span>1,000 Gems + 10 Gacha Tickets</span><em>Copy</em></button>
-<button class="code" data-code="CHRONOERA"><b>CHRONOERA</b><span>1,000 Gems + 10 Gacha Tickets</span><em>Copy</em></button>
-<button class="code" data-code="500LIKES"><b>500LIKES</b><span>500 Gems + 5 Gacha Tickets</span><em>Copy</em></button>
-<button class="code" data-code="THANKYOU"><b>THANKYOU</b><span>10 Gacha Tickets + 500 Gems</span><em>Copy</em></button>
+<button class="code" data-code="THANKYOU"><b>THANKYOU</b><span data-i18n="codeThanks">10 Gacha Tickets + 500 Gems</span><em data-i18n="copy">Copy</em></button>
+<button class="code" data-code="500LIKES"><b>500LIKES</b><span data-i18n="code500">500 Gems + 5 Gacha Tickets</span><em data-i18n="copy">Copy</em></button>
 </div></div>
-    <div class="qa glass"><p><strong>Who makes it?</strong><br>A solo developer (keppekicamp). Bug reports and feedback are welcome in the ZENMAI group on Roblox.</p></div>
+    <div class="qa glass"><p><strong data-i18n="q6">Who makes it?</strong><br><span data-i18n-html="a6">A solo developer (keppekicamp). Bug reports and feedback are welcome in the ZENMAI group on Roblox.</span></p></div>
   </div>
 
-  <h2>Play now</h2>
+  <h2 data-i18n="playTitle">Play now</h2>
   <div class="panel glass">
   <ul>
-    <li>Play on Roblox: <a href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">Legendary Weapon RNG</a></li>
-    <li>Roblox group: <a href="https://www.roblox.com/communities/1096824484/ZENMAI">ZENMAI</a></li>
+    <li><span data-i18n="playOnRoblox">Play on Roblox:</span> <a href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">Legendary Weapon RNG</a></li>
+    <li><span data-i18n="groupLabel">Roblox group:</span> <a href="https://www.roblox.com/communities/1096824484/ZENMAI">ZENMAI</a></li>
     <li>YouTube: <a href="https://youtube.com/@legendaryweaponrng">@legendaryweaponrng</a></li>
     <li>TikTok: @legendaryweaponrng</li>
     <li>Instagram: @legendaryweaponrng</li>
   </ul>
   </div>
 
-  <footer>Official page for Legendary Weapon RNG, maintained by its developer. This page is not affiliated with Roblox Corporation.</footer>
+  <footer data-i18n="footer">Official page for Legendary Weapon RNG, maintained by its developer. This page is not affiliated with Roblox Corporation.</footer>
 </main>
 <dialog class="weaponbox" id="weaponbox"><button aria-label="Close">✕</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
-<div class="bottombar glass"><a href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">&#9654; Play on Roblox (free)</a></div>
+<div class="bottombar glass"><a class="js-cta" href="https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG">&#9654; <span class="js-cta-label">Play on Roblox (free)</span></a></div>
+<script>
+var DIRECT_URL = "https://play.roblox.com/games/start?placeId=124951815167262";
+var GAME_PAGE_URL = "https://www.roblox.com/games/124951815167262/Legendary-Weapon-RNG";
+var STRINGS = {
+  en: {
+    tagline: "A hack-and-slash RPG on Roblox where every weapon drops from an enemy you defeated.",
+    sub: "Legendary Weapon RNG is a free-to-play Roblox RPG made by a solo developer. You fight through areas full of enemies, and the weapons those enemies drop become your arsenal. If you want a stronger weapon, you go and take it from something stronger.",
+    altLink: "Not working? Open the game page instead →",
+    stat1: "weapons", stat2: "rarities", stat3a: "Rarest drop", stat4: "auto-battle for everyone",
+    trailerTitle: "See it in action",
+    trailerSub: "A quick look at the hunt — real gameplay, real drops.",
+    trailerFallback: "Your browser does not support embedded video — watch it on the",
+    gamePage: "Roblox game page",
+    arsenalTitle: "The arsenal",
+    arsenalSub: "Every weapon below is an original design from the game — and in game, none of them are handed to you. Each one drops from an enemy. Chase them all, absorb the spares into your CORE, and keep only the best.",
+    w1: "scythe", w2: "trident", w3: "scythe, 1 in 10,000,000 class", w4: "staff",
+    howTitle: "How it plays",
+    step1: "<strong>Fight</strong> — Battle enemies and bosses across a chain of areas, including HARD difficulty tiers.",
+    step2: "<strong>Drop</strong> — Every defeated enemy can drop a weapon. Your LUCK stat decides how good the drop is, across 20 rarities.",
+    step3: "<strong>Equip and absorb</strong> — Equip the best drops. Absorb the rest into your CORE to grow permanently stronger.",
+    step4: "<strong>Push further</strong> — Stronger weapons open stronger areas, whose enemies drop even better weapons.",
+    afkText: "Your weapons float around you and fight on their own, so the hunt continues hands-free: AFK auto-battle is a core system for every player, not a paid perk. Sessions can be active boss hunts or long idle grinds — both move you forward.",
+    featuresTitle: "Key features",
+    f1: "<strong>500+ weapons</strong>, each with its own power — no two drops are ever exactly the same",
+    f2: "<strong>20 rarities</strong>, from common drops to ERROR at <strong>1 in 10,000,000</strong>",
+    f3: "<strong>Serial Numbers</strong> — the first player to discover a weapon gets their name recorded on it forever",
+    f4: "<strong>CORE system</strong> — absorb duplicate and weaker weapons to grow stronger",
+    f5: "<strong>FORGE</strong> — a second path to chase the rarest weapons",
+    f6: "<strong>Daily BAZAAR</strong> — a player market for trading",
+    f7: "<strong>Leaderboards</strong> — Top Power and Top Asset Value",
+    f8: "<strong>Weekend events</strong> — boosted LUCK and drop rates",
+    f9: "<strong>Solo developed</strong> and actively updated; saves and purchases are permanent",
+    campaignTitle: "Share your hunt, unlock VIP",
+    campaignLead: "Dropped a weapon you're proud of? <strong>Even the smallest post counts</strong> — one screenshot, a short clip, or a few words about your run. Post it on social media, drop the link in the ZENMAI Group Forum, and we'll DM you a special code that unlocks the VIP features.",
+    campaignStep1Title: "Play & snap",
+    campaignStep1: "Grab a screenshot or clip — or just note how it went.",
+    campaignStep2Title: "Post it",
+    campaignStep2: "Any platform, any size. One screenshot is plenty.",
+    campaignStep3Title: "Drop the link",
+    campaignStep3: "Put your post link in the ZENMAI Group Forum, then watch your DMs for your VIP code.",
+    campaignEasy: "One screenshot is enough · follower count doesn't matter",
+    campaignLink: "Open the ZENMAI group →",
+    q1: "How do I get weapons?",
+    a1: "Weapons drop from defeated enemies and bosses — every weapon in your arsenal was taken from something you defeated.",
+    q2: "What is the rarest thing in the game?",
+    a2: "The ERROR rarity, at 1 in 10,000,000. Every weapon also carries a serial number, and the first discoverer's name stays on it permanently, so a true one-of-a-kind drop is possible.",
+    q3: "Can I play AFK?",
+    a3: "Yes. Your weapons fight on their own around you, and auto-battle is built into the game for everyone from the start.",
+    q4: "Is it free to play?",
+    a4: "Yes, completely free to play on Roblox.",
+    q5: "Are there codes?",
+    a5: "Yes — tap a code to copy it. Each code can be redeemed once.",
+    code500: "500 Gems + 5 Gacha Tickets",
+    codeThanks: "10 Gacha Tickets + 500 Gems",
+    copy: "Copy", copied: "Copied",
+    q6: "Who makes it?",
+    a6: 'A solo developer (keppekicamp). Bug reports and feedback are welcome in the <a href="https://www.roblox.com/communities/1096824484/ZENMAI">ZENMAI group</a> on Roblox.',
+    playTitle: "Play now", playOnRoblox: "Play on Roblox:", groupLabel: "Roblox group:",
+    footer: "Official page for Legendary Weapon RNG, maintained by its developer. This page is not affiliated with Roblox Corporation.",
+    ctaDirect: "Play now in your browser — no install", ctaDirectShort: "Play in browser",
+    ctaIos: "Play in the Roblox app (free)", ctaIosShort: "Play free",
+    ctaOther: "Play on Roblox (free)", ctaOtherShort: "Play free",
+    noteDirect: "<strong>A free Roblox account is required.</strong> After you log in or sign up, the game starts right in this tab — nothing to download.",
+    noteIos: "Browser play isn't available on iPhone / iPad yet, so this opens the game page — <strong>play free in the Roblox app with a free Roblox account</strong>. On a PC with Chrome, it runs right in the browser with no install.",
+    noteOther: "Instant browser play works in <strong>Chrome on Windows, Mac and Android</strong>. This button opens the game page, where you can play the usual way with a <strong>free Roblox account</strong>.",
+    envOk: "This device can play in the browser",
+    envIos: "iPhone / iPad: play via the Roblox app",
+    envOther: "Browser play needs Chrome (Windows / Mac / Android)"
+  },
+  ja: {
+    tagline: "倒した敵から武器が落ちる、RobloxのハックアンドスラッシュRPG。",
+    sub: "Legendary Weapon RNGは、個人開発者による基本無料のRoblox RPG。敵の群れを進み、敵が落とした武器がそのまま自分の武器庫になる。もっと強い武器が欲しければ、もっと強い敵から奪い取ろう。",
+    altLink: "うまくいかない場合はゲームページへ →",
+    stat1: "種以上の武器", stat2: "段階のレアリティ", stat3a: "最レアは", stat4: "全員使える自動戦闘",
+    trailerTitle: "プレイ動画",
+    trailerSub: "狩りの様子をぎゅっと。実際のゲームプレイとドロップ。",
+    trailerFallback: "このブラウザは埋め込み動画に未対応です。視聴は",
+    gamePage: "Robloxのゲームページ",
+    arsenalTitle: "武器庫",
+    arsenalSub: "下の武器はすべてゲーム内オリジナルデザイン。ただしゲーム内では、どれも配布されない。全部、敵から落ちる。集め尽くし、余りはCOREに吸収して、最強だけを残そう。",
+    w1: "鎌", w2: "トライデント", w3: "鎌・1,000万分の1クラス", w4: "杖",
+    howTitle: "遊び方",
+    step1: "<strong>戦う</strong>——HARD難易度を含むエリアの連なりで、敵やボスと戦う。",
+    step2: "<strong>落ちる</strong>——倒した敵は全員、武器をドロップしうる。LUCKステータスが、20段階のレアリティのどこを引くかを決める。",
+    step3: "<strong>装備と吸収</strong>——最強のドロップを装備し、残りはCOREに吸収して恒常的に強くなる。",
+    step4: "<strong>さらに奥へ</strong>——強い武器が強いエリアを開き、そこの敵はさらに良い武器を落とす。",
+    afkText: "武器は周囲に浮遊して勝手に戦うので、手を離しても狩りは続く。AFK自動戦闘は課金特典ではなく、全プレイヤーの中核システム。ボス狩りに集中する日も、放置で回す日も、どちらも前進になる。",
+    featuresTitle: "主な特徴",
+    f1: "<strong>500種以上の武器</strong>、それぞれ固有の性能——同じドロップは二度とない",
+    f2: "<strong>20段階のレアリティ</strong>、コモンから1,000万分の1のERRORまで",
+    f3: "<strong>シリアルナンバー</strong>——最初に発見したプレイヤーの名前が、その武器に永久に刻まれる",
+    f4: "<strong>COREシステム</strong>——被りや弱い武器を吸収して強くなる",
+    f5: "<strong>FORGE</strong>——最レア武器を追うもう一つの道",
+    f6: "<strong>デイリーBAZAAR</strong>——プレイヤー同士の取引マーケット",
+    f7: "<strong>ランキング</strong>——Top PowerとTop Asset Value",
+    f8: "<strong>週末イベント</strong>——LUCKとドロップ率アップ",
+    f9: "<strong>個人開発</strong>で継続アップデート中。セーブと購入は永久",
+    campaignTitle: "あなたの狩りをシェアして、VIPを手に入れよう",
+    campaignLead: "自慢の武器が落ちた？ <strong>小さな投稿で大丈夫。</strong>スクショ1枚、短い動画、ひとこと感想——どれでもOK。SNSに投稿して、そのリンクをZENMAIグループのGroup Forumに置いてくれたら、VIP機能が開く特別コードをDMで送ります。",
+    campaignStep1Title: "遊んで撮る",
+    campaignStep1: "スクショでも動画でも、感想だけでも。",
+    campaignStep2Title: "投稿する",
+    campaignStep2: "どのSNSでも、どんなに小さくてもOK。スクショ1枚で十分。",
+    campaignStep3Title: "リンクを置く",
+    campaignStep3: "ZENMAIのGroup Forumに投稿リンクを置いたら、DMにVIPコードが届きます。",
+    campaignEasy: "スクショ1枚でOK · フォロワー数は関係なし",
+    campaignLink: "ZENMAIグループを開く →",
+    q1: "武器はどうやって手に入る？",
+    a1: "倒した敵やボスからドロップする。武器庫の武器は全部、自分が倒した相手から奪ったもの。",
+    q2: "一番レアなものは？",
+    a2: "1,000万分の1のERRORレアリティ。さらに全武器にシリアルナンバーがあり、最初の発見者の名前が永久に残るので、世界に一つのドロップもありうる。",
+    q3: "AFK（放置）で遊べる？",
+    a3: "はい。武器が周囲で勝手に戦い、自動戦闘は最初から全員に組み込まれている。",
+    q4: "無料で遊べる？",
+    a4: "はい。Robloxで完全無料。",
+    q5: "コードはある？",
+    a5: "はい。コードをタップでコピー。各コードは1回だけ引き換え可能。",
+    code500: "ジェム500＋ガチャチケット5枚",
+    codeThanks: "ガチャチケット10枚＋ジェム500",
+    copy: "コピー", copied: "コピー済み",
+    q6: "誰が作ってる？",
+    a6: '個人開発者（keppekicamp）。バグ報告やフィードバックはRobloxの<a href="https://www.roblox.com/communities/1096824484/ZENMAI">ZENMAIグループ</a>へ。',
+    playTitle: "今すぐ遊ぶ", playOnRoblox: "Robloxで遊ぶ：", groupLabel: "Robloxグループ：",
+    footer: "Legendary Weapon RNG公式ページ。開発者本人が運営しています。本ページはRoblox Corporationとは関係ありません。",
+    ctaDirect: "ブラウザで今すぐ遊ぶ（インストール不要）", ctaDirectShort: "ブラウザで遊ぶ",
+    ctaIos: "Robloxアプリで遊ぶ（無料）", ctaIosShort: "無料で遊ぶ",
+    ctaOther: "Robloxで遊ぶ（無料）", ctaOtherShort: "無料で遊ぶ",
+    noteDirect: "<strong>無料のRobloxアカウントが必要です。</strong>ログイン／登録後はそのままこのタブでゲームが始まります。ダウンロードは不要です。",
+    noteIos: "iPhone／iPadはブラウザ起動に未対応のため、ゲームページへ案内します。<strong>無料のRobloxアカウントで、Robloxアプリから無料で遊べます。</strong>PCのChromeならインストール不要でブラウザ起動できます。",
+    noteOther: "ブラウザ起動は<strong>Windows／Mac／AndroidのChrome</strong>対応です。このボタンはゲームページへ進み、<strong>無料のRobloxアカウント</strong>で通常の方法で遊べます。",
+    envOk: "この端末はブラウザ起動に対応",
+    envIos: "iPhone／iPad：アプリでプレイ",
+    envOther: "ブラウザ起動はChrome（Windows／Mac／Android）対応"
+  }
+};
+function detectEnv() {
+  var ua = navigator.userAgent || "";
+  var isIOS = /iPhone|iPad|iPod/.test(ua) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (isIOS) return "ios";
+  var inApp = /FBAN|FBAV|Instagram|Line\/|Twitter|musical_ly|TikTok|MicroMessenger|Snapchat|Pinterest|; wv\)/.test(ua);
+  var isChrome = /Chrome\//.test(ua) && !/Edg\/|OPR\/|SamsungBrowser|YaBrowser|CriOS/.test(ua);
+  var osOk = /Windows|Macintosh|Android/.test(ua);
+  if (isChrome && osOk && !inApp) return "direct";
+  return "other";
+}
+var ENV = detectEnv();
+var lang = (navigator.language || "en").toLowerCase().indexOf("ja") === 0 ? "ja" : "en";
+function applyLang(next) {
+  lang = next;
+  var t = STRINGS[lang];
+  document.documentElement.lang = lang;
+  document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+  document.getElementById("lang-ja").setAttribute("aria-pressed", lang === "ja" ? "true" : "false");
+  document.querySelectorAll("[data-i18n]").forEach(function (el) {
+    var k = el.getAttribute("data-i18n"); if (t[k]) el.textContent = t[k];
+  });
+  document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+    var k = el.getAttribute("data-i18n-html"); if (t[k]) el.innerHTML = t[k];
+  });
+  var href, label, short, note, envText;
+  if (ENV === "direct") { href = DIRECT_URL; label = t.ctaDirect; short = t.ctaDirectShort; note = t.noteDirect; envText = t.envOk; }
+  else if (ENV === "ios") { href = GAME_PAGE_URL; label = t.ctaIos; short = t.ctaIosShort; note = t.noteIos; envText = t.envIos; }
+  else { href = GAME_PAGE_URL; label = t.ctaOther; short = t.ctaOtherShort; note = t.noteOther; envText = t.envOther; }
+  document.querySelectorAll(".js-cta").forEach(function (a) { a.setAttribute("href", href); });
+  document.querySelectorAll(".js-cta-label").forEach(function (el) { el.textContent = label; });
+  document.querySelectorAll(".js-cta-short").forEach(function (el) { el.textContent = short; });
+  document.querySelector(".js-cta-note").innerHTML = note;
+  document.querySelector(".js-cta-alt").hidden = ENV !== "direct";
+  document.querySelector(".js-env-text").textContent = envText;
+  document.querySelector(".js-env-pill").className = "env-pill js-env-pill" + (ENV === "direct" ? " ok" : "");
+}
+document.getElementById("lang-en").addEventListener("click", function () { applyLang("en"); });
+document.getElementById("lang-ja").addEventListener("click", function () { applyLang("ja"); });
+applyLang(lang);
+</script>
 <script>
 document.querySelectorAll('.glass').forEach(el=>{
   el.addEventListener('pointermove',e=>{
@@ -370,8 +535,8 @@ box.addEventListener('click',e=>{if(e.target===box)box.close();});
 document.querySelectorAll('.code').forEach(btn=>{
   btn.addEventListener('click',async()=>{
     try{await navigator.clipboard.writeText(btn.dataset.code);}catch(e){}
-    const em=btn.querySelector('em'); em.textContent='Copied';
-    setTimeout(()=>em.textContent='Copy',1600);
+    const em=btn.querySelector('em'); em.textContent=STRINGS[lang].copied;
+    setTimeout(()=>em.textContent=STRINGS[lang].copy,1600);
   });
 });
 
